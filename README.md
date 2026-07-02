@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Nataliia 👋
 
-<!--
-**datascinata/datascinata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist with a background in AI quality evaluation and analytics.
 
-Here are some ideas to get you started:
+🔹 Python
+🔹 SQL
+🔹 Machine Learning
+🔹 Statistics
+🔹 Data Visualization
+🔹 Power BI
+🔹 Jupyter Notebook
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current focus:
+- Data Analysis
+- Predictive Modeling
+- Customer Analytics
+- Time Series Forecasting
